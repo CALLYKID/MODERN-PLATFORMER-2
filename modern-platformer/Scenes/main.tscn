@@ -1,0 +1,769 @@
+[gd_scene format=4 uid="uid://bvffxpp5fpn1"]
+
+[ext_resource type="Texture2D" uid="uid://45s70hwes1ii" path="res://Art/Platformer assets/Sprites/Backgrounds/Default/background_clouds.png" id="1_8gbba"]
+[ext_resource type="Script" uid="uid://c8yadh2rwh1hb" path="res://Scripts/ui.gd" id="1_ynf5e"]
+[ext_resource type="Texture2D" uid="uid://bwpbkf74a8tbf" path="res://Art/Platformer assets/Sprites/Backgrounds/Default/background_solid_sky.png" id="2_jjvhh"]
+[ext_resource type="Texture2D" uid="uid://d2blgne7uux6d" path="res://Art/Platformer assets/Sprites/Backgrounds/Default/background_fade_hills.png" id="3_kry3j"]
+[ext_resource type="Texture2D" uid="uid://cwpcxv76c44ps" path="res://Art/Platformer assets/Spritesheets/spritesheet-tiles-default.png" id="4_jjvhh"]
+[ext_resource type="Texture2D" uid="uid://ddl3o2du3plhh" path="res://Art/kenney_ui-pack/PNG/Blue/Default/button_rectangle_border.png" id="5_kry3j"]
+[ext_resource type="Texture2D" uid="uid://dqf5kpt5v4wmt" path="res://Art/Platformer assets/Sprites/Tiles/Double/heart.png" id="6_344ge"]
+[ext_resource type="Texture2D" uid="uid://ly0ofinejvrg" path="res://Art/Platformer assets/Sprites/Tiles/Default/gem_yellow.png" id="7_ynf5e"]
+[ext_resource type="Texture2D" uid="uid://ded4btwu1e2r7" path="res://Art/Platformer assets/Sprites/Tiles/Default/coin_gold.png" id="8_hptm8"]
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_kry3j"]
+texture = ExtResource("4_jjvhh")
+separation = Vector2i(1, 1)
+texture_region_size = Vector2i(64, 64)
+12:9/0 = 0
+0:0/0 = 0
+1:0/0 = 0
+2:0/0 = 0
+3:0/0 = 0
+4:0/0 = 0
+5:0/0 = 0
+6:0/0 = 0
+7:0/0 = 0
+8:0/0 = 0
+9:0/0 = 0
+10:0/0 = 0
+11:0/0 = 0
+12:0/0 = 0
+13:0/0 = 0
+14:0/0 = 0
+15:0/0 = 0
+16:0/0 = 0
+17:0/0 = 0
+0:1/0 = 0
+1:1/0 = 0
+2:1/0 = 0
+3:1/0 = 0
+4:1/0 = 0
+5:1/0 = 0
+6:1/0 = 0
+7:1/0 = 0
+8:1/0 = 0
+9:1/0 = 0
+10:1/0 = 0
+11:1/0 = 0
+12:1/0 = 0
+13:1/0 = 0
+14:1/0 = 0
+15:1/0 = 0
+16:1/0 = 0
+17:1/0 = 0
+0:2/0 = 0
+1:2/0 = 0
+2:2/0 = 0
+3:2/0 = 0
+4:2/0 = 0
+5:2/0 = 0
+6:2/0 = 0
+7:2/0 = 0
+8:2/0 = 0
+9:2/0 = 0
+10:2/0 = 0
+11:2/0 = 0
+12:2/0 = 0
+13:2/0 = 0
+14:2/0 = 0
+15:2/0 = 0
+16:2/0 = 0
+17:2/0 = 0
+0:3/0 = 0
+1:3/0 = 0
+2:3/0 = 0
+3:3/0 = 0
+4:3/0 = 0
+5:3/0 = 0
+6:3/0 = 0
+7:3/0 = 0
+8:3/0 = 0
+9:3/0 = 0
+10:3/0 = 0
+11:3/0 = 0
+12:3/0 = 0
+13:3/0 = 0
+14:3/0 = 0
+15:3/0 = 0
+16:3/0 = 0
+17:3/0 = 0
+0:4/0 = 0
+1:4/0 = 0
+2:4/0 = 0
+3:4/0 = 0
+4:4/0 = 0
+5:4/0 = 0
+6:4/0 = 0
+7:4/0 = 0
+8:4/0 = 0
+9:4/0 = 0
+10:4/0 = 0
+11:4/0 = 0
+12:4/0 = 0
+13:4/0 = 0
+14:4/0 = 0
+15:4/0 = 0
+16:4/0 = 0
+17:4/0 = 0
+0:5/0 = 0
+1:5/0 = 0
+2:5/0 = 0
+3:5/0 = 0
+4:5/0 = 0
+5:5/0 = 0
+6:5/0 = 0
+7:5/0 = 0
+8:5/0 = 0
+9:5/0 = 0
+10:5/0 = 0
+11:5/0 = 0
+12:5/0 = 0
+13:5/0 = 0
+14:5/0 = 0
+15:5/0 = 0
+16:5/0 = 0
+17:5/0 = 0
+0:6/0 = 0
+1:6/0 = 0
+2:6/0 = 0
+3:6/0 = 0
+4:6/0 = 0
+5:6/0 = 0
+6:6/0 = 0
+7:6/0 = 0
+8:6/0 = 0
+9:6/0 = 0
+10:6/0 = 0
+11:6/0 = 0
+12:6/0 = 0
+13:6/0 = 0
+14:6/0 = 0
+15:6/0 = 0
+16:6/0 = 0
+17:6/0 = 0
+0:7/0 = 0
+1:7/0 = 0
+2:7/0 = 0
+3:7/0 = 0
+4:7/0 = 0
+5:7/0 = 0
+6:7/0 = 0
+7:7/0 = 0
+8:7/0 = 0
+9:7/0 = 0
+10:7/0 = 0
+11:7/0 = 0
+12:7/0 = 0
+13:7/0 = 0
+14:7/0 = 0
+15:7/0 = 0
+16:7/0 = 0
+17:7/0 = 0
+0:8/0 = 0
+1:8/0 = 0
+2:8/0 = 0
+3:8/0 = 0
+4:8/0 = 0
+5:8/0 = 0
+6:8/0 = 0
+7:8/0 = 0
+8:8/0 = 0
+9:8/0 = 0
+10:8/0 = 0
+11:8/0 = 0
+12:8/0 = 0
+13:8/0 = 0
+14:8/0 = 0
+15:8/0 = 0
+16:8/0 = 0
+17:8/0 = 0
+0:9/0 = 0
+1:9/0 = 0
+2:9/0 = 0
+3:9/0 = 0
+4:9/0 = 0
+5:9/0 = 0
+6:9/0 = 0
+7:9/0 = 0
+8:9/0 = 0
+9:9/0 = 0
+10:9/0 = 0
+11:9/0 = 0
+13:9/0 = 0
+14:9/0 = 0
+15:9/0 = 0
+16:9/0 = 0
+17:9/0 = 0
+0:10/0 = 0
+1:10/0 = 0
+2:10/0 = 0
+3:10/0 = 0
+4:10/0 = 0
+5:10/0 = 0
+6:10/0 = 0
+7:10/0 = 0
+8:10/0 = 0
+9:10/0 = 0
+10:10/0 = 0
+11:10/0 = 0
+12:10/0 = 0
+13:10/0 = 0
+14:10/0 = 0
+15:10/0 = 0
+16:10/0 = 0
+17:10/0 = 0
+0:11/0 = 0
+1:11/0 = 0
+2:11/0 = 0
+3:11/0 = 0
+4:11/0 = 0
+5:11/0 = 0
+6:11/0 = 0
+7:11/0 = 0
+8:11/0 = 0
+9:11/0 = 0
+10:11/0 = 0
+11:11/0 = 0
+12:11/0 = 0
+13:11/0 = 0
+14:11/0 = 0
+15:11/0 = 0
+16:11/0 = 0
+17:11/0 = 0
+0:12/0 = 0
+1:12/0 = 0
+2:12/0 = 0
+3:12/0 = 0
+4:12/0 = 0
+5:12/0 = 0
+6:12/0 = 0
+7:12/0 = 0
+8:12/0 = 0
+9:12/0 = 0
+10:12/0 = 0
+11:12/0 = 0
+12:12/0 = 0
+13:12/0 = 0
+14:12/0 = 0
+15:12/0 = 0
+16:12/0 = 0
+17:12/0 = 0
+0:13/0 = 0
+1:13/0 = 0
+2:13/0 = 0
+3:13/0 = 0
+4:13/0 = 0
+5:13/0 = 0
+6:13/0 = 0
+7:13/0 = 0
+8:13/0 = 0
+9:13/0 = 0
+10:13/0 = 0
+11:13/0 = 0
+12:13/0 = 0
+13:13/0 = 0
+14:13/0 = 0
+15:13/0 = 0
+16:13/0 = 0
+17:13/0 = 0
+0:14/0 = 0
+1:14/0 = 0
+2:14/0 = 0
+3:14/0 = 0
+4:14/0 = 0
+5:14/0 = 0
+6:14/0 = 0
+7:14/0 = 0
+8:14/0 = 0
+9:14/0 = 0
+10:14/0 = 0
+11:14/0 = 0
+12:14/0 = 0
+13:14/0 = 0
+14:14/0 = 0
+15:14/0 = 0
+16:14/0 = 0
+17:14/0 = 0
+0:15/0 = 0
+1:15/0 = 0
+2:15/0 = 0
+3:15/0 = 0
+4:15/0 = 0
+5:15/0 = 0
+6:15/0 = 0
+7:15/0 = 0
+8:15/0 = 0
+9:15/0 = 0
+10:15/0 = 0
+11:15/0 = 0
+12:15/0 = 0
+13:15/0 = 0
+14:15/0 = 0
+15:15/0 = 0
+16:15/0 = 0
+17:15/0 = 0
+0:16/0 = 0
+1:16/0 = 0
+2:16/0 = 0
+3:16/0 = 0
+4:16/0 = 0
+5:16/0 = 0
+6:16/0 = 0
+7:16/0 = 0
+8:16/0 = 0
+9:16/0 = 0
+10:16/0 = 0
+11:16/0 = 0
+12:16/0 = 0
+13:16/0 = 0
+14:16/0 = 0
+15:16/0 = 0
+16:16/0 = 0
+17:16/0 = 0
+0:17/0 = 0
+1:17/0 = 0
+2:17/0 = 0
+3:17/0 = 0
+4:17/0 = 0
+5:17/0 = 0
+6:17/0 = 0
+7:17/0 = 0
+8:17/0 = 0
+9:17/0 = 0
+10:17/0 = 0
+11:17/0 = 0
+12:17/0 = 0
+13:17/0 = 0
+14:17/0 = 0
+15:17/0 = 0
+16:17/0 = 0
+17:17/0 = 0
+
+[sub_resource type="TileSet" id="TileSet_jmpqu"]
+tile_size = Vector2i(64, 64)
+sources/0 = SubResource("TileSetAtlasSource_kry3j")
+
+[sub_resource type="LabelSettings" id="LabelSettings_jmpqu"]
+font_size = 90
+font_color = Color(1.0659664, 0.4326167, 0.5242857, 1)
+outline_size = 20
+outline_color = Color(0, 0, 0, 1)
+
+[sub_resource type="LabelSettings" id="LabelSettings_aqf4a"]
+font_size = 45
+font_color = Color(1, 0.5294118, 0, 1)
+shadow_color = Color(0, 0, 0, 0.91764706)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_6bp64"]
+bg_color = Color(0.6, 0.6, 0.6, 0)
+
+[sub_resource type="LabelSettings" id="LabelSettings_hptm8"]
+font_size = 50
+font_color = Color(0.9395707, 0.25278953, 0, 1)
+shadow_color = Color(0, 0, 0, 0.91764706)
+
+[sub_resource type="LabelSettings" id="LabelSettings_lekp7"]
+font_size = 60
+font_color = Color(1.3197551, 0.82153577, 0.25128478, 1)
+outline_size = 15
+outline_color = Color(0.017020682, 0.017020678, 0.017020678, 1)
+
+[sub_resource type="LabelSettings" id="LabelSettings_6wwi1"]
+font_size = 100
+font_color = Color(0.5027757, 0.1331071, 0.23456305, 1)
+outline_size = 10
+outline_color = Color(0.8020835, 0.30135363, 0.32161447, 0.81960785)
+shadow_size = 20
+shadow_color = Color(1.098, 0.599, 0, 0.78)
+
+[sub_resource type="LabelSettings" id="LabelSettings_344ge"]
+font_size = 40
+font_color = Color(0.3662107, 0.16530558, 0.020534143, 1)
+outline_size = 2
+outline_color = Color(0.4326, 0.22182338, 1.7863236e-07, 1)
+shadow_size = 5
+shadow_color = Color(1.098, 0.599, 0, 0.78)
+
+[node name="main" type="Node2D" unique_id=2087145078]
+
+[node name="UI" type="Node2D" parent="." unique_id=1564851221]
+script = ExtResource("1_ynf5e")
+
+[node name="Menu" type="CanvasLayer" parent="UI" unique_id=529808707]
+
+[node name="ScrollingBackground" type="Node2D" parent="UI/Menu" unique_id=1050360398]
+modulate = Color(0.31182042, 0.61429906, 0, 1)
+
+[node name="Parallax2DClouds" type="Parallax2D" parent="UI/Menu/ScrollingBackground" unique_id=1195271817]
+repeat_size = Vector2(255, 0)
+autoscroll = Vector2(-30, 0)
+repeat_times = 60
+
+[node name="Sprite2D" type="Sprite2D" parent="UI/Menu/ScrollingBackground/Parallax2DClouds" unique_id=1951376729]
+position = Vector2(1, 271)
+texture = ExtResource("1_8gbba")
+
+[node name="Parallax2DSkyAbove" type="Parallax2D" parent="UI/Menu/ScrollingBackground" unique_id=2002778262]
+repeat_size = Vector2(255, 0)
+autoscroll = Vector2(-30, 0)
+repeat_times = 60
+
+[node name="Sprite2D" type="Sprite2D" parent="UI/Menu/ScrollingBackground/Parallax2DSkyAbove" unique_id=1498726958]
+position = Vector2(-9, -440.5)
+scale = Vector2(1, 5.0117188)
+texture = ExtResource("2_jjvhh")
+
+[node name="Parallax2DSkyBelow" type="Parallax2D" parent="UI/Menu/ScrollingBackground" unique_id=1453199080]
+repeat_size = Vector2(255, 0)
+autoscroll = Vector2(-30, 0)
+repeat_times = 60
+
+[node name="Sprite2D" type="Sprite2D" parent="UI/Menu/ScrollingBackground/Parallax2DSkyBelow" unique_id=142520123]
+position = Vector2(3, 1217.5)
+scale = Vector2(1, 4.6679688)
+texture = ExtResource("2_jjvhh")
+
+[node name="Parallax2DHills" type="Parallax2D" parent="UI/Menu/ScrollingBackground" unique_id=251903374]
+repeat_size = Vector2(255, 0)
+autoscroll = Vector2(-65, 0)
+repeat_times = 60
+
+[node name="Sprite2D" type="Sprite2D" parent="UI/Menu/ScrollingBackground/Parallax2DHills" unique_id=1400107209]
+position = Vector2(-24, 497)
+texture = ExtResource("3_kry3j")
+
+[node name="Ground" type="Node2D" parent="UI/Menu" unique_id=725744285]
+
+[node name="TileMapLayer" type="TileMapLayer" parent="UI/Menu/Ground" unique_id=1067254741]
+tile_map_data = PackedByteArray("AAAAAAgAAAALAAkAAAAAAAkAAAAIAAkAAAAAAAoAAAAIAAkAAAABAAgAAAALAAkAAAABAAkAAAAIAAkAAAABAAoAAAAIAAkAAAACAAgAAAALAAkAAAACAAkAAAAIAAkAAAACAAoAAAAIAAkAAAADAAgAAAALAAkAAAADAAkAAAAIAAkAAAADAAoAAAAIAAkAAAAEAAgAAAALAAkAAAAEAAkAAAAIAAkAAAAEAAoAAAAIAAkAAAAFAAgAAAALAAkAAAAFAAkAAAAIAAkAAAAFAAoAAAAIAAkAAAAGAAgAAAALAAkAAAAGAAkAAAAIAAkAAAAGAAoAAAAIAAkAAAAHAAgAAAALAAkAAAAHAAkAAAAIAAkAAAAHAAoAAAAIAAkAAAAIAAgAAAALAAkAAAAIAAkAAAAIAAkAAAAIAAoAAAAIAAkAAAAJAAgAAAALAAkAAAAJAAkAAAAIAAkAAAAJAAoAAAAIAAkAAAAKAAgAAAALAAkAAAAKAAkAAAAIAAkAAAAKAAoAAAAIAAkAAAALAAgAAAALAAkAAAALAAkAAAAIAAkAAAALAAoAAAAIAAkAAAAMAAgAAAALAAkAAAAMAAkAAAAIAAkAAAAMAAoAAAAIAAkAAAANAAgAAAALAAkAAAANAAkAAAAIAAkAAAANAAoAAAAIAAkAAAAOAAgAAAALAAkAAAAOAAkAAAAIAAkAAAAOAAoAAAAIAAkAAAAPAAgAAAALAAkAAAAPAAkAAAAIAAkAAAAPAAoAAAAIAAkAAAAQAAgAAAALAAkAAAAQAAkAAAAIAAkAAAAQAAoAAAAIAAkAAAARAAgAAAALAAkAAAARAAkAAAAIAAkAAAARAAoAAAAIAAkAAAASAAgAAAALAAkAAAASAAkAAAAIAAkAAAASAAoAAAAIAAkAAAATAAgAAAALAAkAAAATAAkAAAAIAAkAAAATAAoAAAAIAAkAAAAUAAgAAAALAAkAAAAUAAkAAAAIAAkAAAAUAAoAAAAIAAkAAAAVAAgAAAALAAkAAAAVAAkAAAAIAAkAAAAVAAoAAAAIAAkAAAAWAAgAAAALAAkAAAAWAAkAAAAIAAkAAAAWAAoAAAAIAAkAAAAXAAgAAAALAAkAAAAXAAkAAAAIAAkAAAAXAAoAAAAIAAkAAAAYAAgAAAALAAkAAAAYAAkAAAAIAAkAAAAYAAoAAAAIAAkAAAAZAAgAAAALAAkAAAAZAAkAAAAIAAkAAAAZAAoAAAAIAAkAAAD7/wgAAAALAAkAAAD7/wkAAAAIAAkAAAD7/woAAAAIAAkAAAD8/wgAAAALAAkAAAD8/wkAAAAIAAkAAAD8/woAAAAIAAkAAAD9/wgAAAALAAkAAAD9/wkAAAAIAAkAAAD9/woAAAAIAAkAAAD+/wgAAAALAAkAAAD+/wkAAAAIAAkAAAD+/woAAAAIAAkAAAD//wgAAAALAAkAAAD//wkAAAAIAAkAAAD//woAAAAIAAkAAAA=")
+tile_set = SubResource("TileSet_jmpqu")
+
+[node name="Label" type="Label" parent="UI/Menu" unique_id=1832716484]
+offset_right = 1145.0
+offset_bottom = 318.0
+text = "MODERN PLATFORMER"
+label_settings = SubResource("LabelSettings_jmpqu")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="MuteButton" type="Node2D" parent="UI/Menu/Label" unique_id=1173643044]
+
+[node name="NinePatchRect" type="NinePatchRect" parent="UI/Menu/Label/MuteButton" unique_id=1550174122]
+offset_right = 86.0
+offset_bottom = 81.0
+texture = ExtResource("5_kry3j")
+patch_margin_left = 5
+patch_margin_top = 5
+patch_margin_right = 5
+patch_margin_bottom = 5
+
+[node name="Label" type="Label" parent="UI/Menu/Label/MuteButton" unique_id=851852615]
+offset_left = 18.0
+offset_top = 4.0
+offset_right = 68.0
+offset_bottom = 78.0
+text = "M"
+label_settings = SubResource("LabelSettings_aqf4a")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="ButtonMute" type="Button" parent="UI/Menu/Label/MuteButton" unique_id=649548928]
+offset_right = 84.0
+offset_bottom = 80.0
+theme_type_variation = &"FlatButton"
+theme_override_styles/focus = SubResource("StyleBoxFlat_6bp64")
+
+[node name="LevelOne" type="Node2D" parent="UI/Menu/Label" unique_id=1875143700]
+position = Vector2(-51, 5)
+
+[node name="NinePatchRect" type="NinePatchRect" parent="UI/Menu/Label/LevelOne" unique_id=1214459453]
+offset_left = 69.0
+offset_top = 327.0
+offset_right = 352.0
+offset_bottom = 408.0
+texture = ExtResource("5_kry3j")
+patch_margin_left = 5
+patch_margin_top = 5
+patch_margin_right = 5
+patch_margin_bottom = 5
+
+[node name="Label" type="Label" parent="UI/Menu/Label/LevelOne" unique_id=651477462]
+offset_left = 80.0
+offset_top = 327.0
+offset_right = 337.0
+offset_bottom = 401.0
+text = "Level One"
+label_settings = SubResource("LabelSettings_aqf4a")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="ButtonLevelOne" type="Button" parent="UI/Menu/Label/LevelOne" unique_id=1847155517]
+offset_left = 73.0
+offset_top = 333.0
+offset_right = 347.0
+offset_bottom = 402.0
+theme_type_variation = &"FlatButton"
+theme_override_styles/focus = SubResource("StyleBoxFlat_6bp64")
+
+[node name="LevelTwo" type="Node2D" parent="UI/Menu/Label" unique_id=1874357442]
+position = Vector2(365, 5)
+metadata/_edit_group_ = true
+
+[node name="NinePatchRect" type="NinePatchRect" parent="UI/Menu/Label/LevelTwo" unique_id=1171128460]
+offset_left = 69.0
+offset_top = 327.0
+offset_right = 352.0
+offset_bottom = 408.0
+texture = ExtResource("5_kry3j")
+patch_margin_left = 5
+patch_margin_top = 5
+patch_margin_right = 5
+patch_margin_bottom = 5
+
+[node name="Label" type="Label" parent="UI/Menu/Label/LevelTwo" unique_id=653026026]
+offset_left = 80.0
+offset_top = 327.0
+offset_right = 337.0
+offset_bottom = 401.0
+text = "Level Two"
+label_settings = SubResource("LabelSettings_aqf4a")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="ButtonLevelTwo" type="Button" parent="UI/Menu/Label/LevelTwo" unique_id=1454274512]
+offset_left = 72.0
+offset_top = 333.0
+offset_right = 344.0
+offset_bottom = 405.0
+theme_type_variation = &"FlatButton"
+theme_override_styles/focus = SubResource("StyleBoxFlat_6bp64")
+
+[node name="LevelThree" type="Node2D" parent="UI/Menu/Label" unique_id=630259836]
+position = Vector2(781, 5)
+metadata/_edit_group_ = true
+
+[node name="NinePatchRect" type="NinePatchRect" parent="UI/Menu/Label/LevelThree" unique_id=2069721673]
+offset_left = 69.0
+offset_top = 327.0
+offset_right = 352.0
+offset_bottom = 408.0
+texture = ExtResource("5_kry3j")
+patch_margin_left = 5
+patch_margin_top = 5
+patch_margin_right = 5
+patch_margin_bottom = 5
+
+[node name="Label" type="Label" parent="UI/Menu/Label/LevelThree" unique_id=706744027]
+offset_left = 80.0
+offset_top = 327.0
+offset_right = 337.0
+offset_bottom = 401.0
+text = "Level Three"
+label_settings = SubResource("LabelSettings_aqf4a")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="ButtonLevelThree" type="Button" parent="UI/Menu/Label/LevelThree" unique_id=711035974]
+offset_left = 77.0
+offset_top = 333.0
+offset_right = 344.0
+offset_bottom = 405.0
+theme_type_variation = &"FlatButton"
+theme_override_styles/focus = SubResource("StyleBoxFlat_6bp64")
+
+[node name="InGame" type="CanvasLayer" parent="UI" unique_id=725676621]
+visible = false
+
+[node name="QuitButton" type="Node2D" parent="UI/InGame" unique_id=430142968]
+position = Vector2(1050, 11)
+
+[node name="NinePatchRect" type="NinePatchRect" parent="UI/InGame/QuitButton" unique_id=1434494880]
+offset_right = 86.0
+offset_bottom = 81.0
+texture = ExtResource("5_kry3j")
+patch_margin_left = 5
+patch_margin_top = 5
+patch_margin_right = 5
+patch_margin_bottom = 5
+
+[node name="Label" type="Label" parent="UI/InGame/QuitButton" unique_id=1992768947]
+offset_left = 18.0
+offset_top = -8.0
+offset_right = 68.0
+offset_bottom = 88.0
+text = "X"
+label_settings = SubResource("LabelSettings_hptm8")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="ButtonMenu" type="Button" parent="UI/InGame/QuitButton" unique_id=466553418]
+offset_right = 84.0
+offset_bottom = 80.0
+theme_type_variation = &"FlatButton"
+theme_override_colors/font_color = Color(0.43109658, 0.41116711, 0.035958387, 1)
+theme_override_styles/focus = SubResource("StyleBoxFlat_6bp64")
+
+[node name="Hearts" type="Node2D" parent="UI/InGame" unique_id=1698474049]
+
+[node name="NormalHearts" type="Node2D" parent="UI/InGame/Hearts" unique_id=1349044448]
+
+[node name="H1" type="Sprite2D" parent="UI/InGame/Hearts/NormalHearts" unique_id=523681704]
+position = Vector2(70, 62)
+scale = Vector2(1.5, 1.5)
+texture = ExtResource("6_344ge")
+
+[node name="H2" type="Sprite2D" parent="UI/InGame/Hearts/NormalHearts" unique_id=271926509]
+position = Vector2(201.00002, 62.000004)
+scale = Vector2(1.5, 1.5)
+texture = ExtResource("6_344ge")
+
+[node name="H3" type="Sprite2D" parent="UI/InGame/Hearts/NormalHearts" unique_id=1654052664]
+position = Vector2(341, 62)
+scale = Vector2(1.5, 1.5)
+texture = ExtResource("6_344ge")
+
+[node name="PowerHearts" type="Node2D" parent="UI/InGame/Hearts" unique_id=719784628]
+visible = false
+
+[node name="H1" type="Sprite2D" parent="UI/InGame/Hearts/PowerHearts" unique_id=1390169236]
+position = Vector2(70, 62)
+scale = Vector2(2, 2)
+texture = ExtResource("7_ynf5e")
+
+[node name="H2" type="Sprite2D" parent="UI/InGame/Hearts/PowerHearts" unique_id=46316318]
+position = Vector2(241, 62)
+scale = Vector2(2, 2)
+texture = ExtResource("7_ynf5e")
+
+[node name="H3" type="Sprite2D" parent="UI/InGame/Hearts/PowerHearts" unique_id=1315832993]
+position = Vector2(399, 62)
+scale = Vector2(2, 2)
+texture = ExtResource("7_ynf5e")
+
+[node name="TextCounter" type="Node2D" parent="UI/InGame" unique_id=438355070]
+
+[node name="Sprite2D" type="Sprite2D" parent="UI/InGame/TextCounter" unique_id=765607203]
+position = Vector2(988, 57)
+scale = Vector2(2, 2)
+texture = ExtResource("8_hptm8")
+
+[node name="Label" type="Label" parent="UI/InGame/TextCounter" unique_id=710668118]
+offset_left = 752.0
+offset_top = 4.0
+offset_right = 940.0
+offset_bottom = 101.0
+text = "0"
+label_settings = SubResource("LabelSettings_lekp7")
+horizontal_alignment = 2
+vertical_alignment = 1
+
+[node name="GameOver" type="CanvasLayer" parent="UI" unique_id=664271644]
+visible = false
+
+[node name="Label" type="Label" parent="UI/GameOver" unique_id=867356676]
+offset_left = 68.0
+offset_top = 95.0
+offset_right = 1093.0
+offset_bottom = 372.0
+text = "Game Over
+"
+label_settings = SubResource("LabelSettings_6wwi1")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="MenuButton" type="Node2D" parent="UI/GameOver" unique_id=1137682402]
+position = Vector2(368, 148)
+metadata/_edit_group_ = true
+
+[node name="NinePatchRect" type="NinePatchRect" parent="UI/GameOver/MenuButton" unique_id=690854293]
+offset_left = 69.0
+offset_top = 327.0
+offset_right = 352.0
+offset_bottom = 408.0
+texture = ExtResource("5_kry3j")
+patch_margin_left = 5
+patch_margin_top = 5
+patch_margin_right = 5
+patch_margin_bottom = 5
+
+[node name="Label" type="Label" parent="UI/GameOver/MenuButton" unique_id=428223075]
+offset_left = 80.0
+offset_top = 327.0
+offset_right = 337.0
+offset_bottom = 401.0
+text = "Menu"
+label_settings = SubResource("LabelSettings_aqf4a")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="ButtonMenu" type="Button" parent="UI/GameOver/MenuButton" unique_id=1018093163]
+offset_left = 73.0
+offset_top = 333.0
+offset_right = 347.0
+offset_bottom = 402.0
+theme_type_variation = &"FlatButton"
+theme_override_styles/focus = SubResource("StyleBoxFlat_6bp64")
+
+[node name="GameWin" type="CanvasLayer" parent="UI" unique_id=137118053]
+visible = false
+
+[node name="Label" type="Label" parent="UI/GameWin" unique_id=63688669]
+offset_left = 68.0
+offset_top = -17.0
+offset_right = 1093.0
+offset_bottom = 260.0
+text = "YOU WIN!🏆"
+label_settings = SubResource("LabelSettings_6wwi1")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="LabelCoins" type="Label" parent="UI/GameWin" unique_id=644218417]
+offset_left = 24.0
+offset_top = 86.0
+offset_right = 1049.0
+offset_bottom = 363.0
+text = "Coins: 0"
+label_settings = SubResource("LabelSettings_344ge")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="MenuButton" type="Node2D" parent="UI/GameWin" unique_id=484042210]
+position = Vector2(344, 148)
+metadata/_edit_group_ = true
+
+[node name="NinePatchRect" type="NinePatchRect" parent="UI/GameWin/MenuButton" unique_id=1629620035]
+offset_left = 69.0
+offset_top = 327.0
+offset_right = 352.0
+offset_bottom = 408.0
+texture = ExtResource("5_kry3j")
+patch_margin_left = 5
+patch_margin_top = 5
+patch_margin_right = 5
+patch_margin_bottom = 5
+
+[node name="Label" type="Label" parent="UI/GameWin/MenuButton" unique_id=665332990]
+offset_left = 80.0
+offset_top = 327.0
+offset_right = 337.0
+offset_bottom = 401.0
+text = "Menu"
+label_settings = SubResource("LabelSettings_aqf4a")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="ButtonMenu" type="Button" parent="UI/GameWin/MenuButton" unique_id=394643684]
+offset_left = 73.0
+offset_top = 333.0
+offset_right = 347.0
+offset_bottom = 402.0
+theme_type_variation = &"FlatButton"
+theme_override_styles/focus = SubResource("StyleBoxFlat_6bp64")
+
+[connection signal="pressed" from="UI/Menu/Label/MuteButton/ButtonMute" to="UI" method="_on_button_mute_pressed"]
+[connection signal="pressed" from="UI/Menu/Label/LevelOne/ButtonLevelOne" to="UI" method="_on_button_level_one_pressed"]
+[connection signal="pressed" from="UI/Menu/Label/LevelTwo/ButtonLevelTwo" to="UI" method="_on_button_level_two_pressed"]
+[connection signal="pressed" from="UI/Menu/Label/LevelThree/ButtonLevelThree" to="UI" method="_on_button_level_three_pressed"]
+[connection signal="pressed" from="UI/InGame/QuitButton/ButtonMenu" to="UI" method="_on_button_menu_pressed"]
+[connection signal="pressed" from="UI/GameOver/MenuButton/ButtonMenu" to="UI" method="_on_button_menu_pressed"]
+[connection signal="pressed" from="UI/GameWin/MenuButton/ButtonMenu" to="UI" method="_on_button_menu_pressed"]
