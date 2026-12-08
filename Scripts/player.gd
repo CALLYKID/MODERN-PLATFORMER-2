@@ -115,7 +115,7 @@ func _on_area_2d_hit_box_body_entered(body: Node2D) -> void:
 		in_enemy = true
 		if hurting == false and game_ended == false:
 			player_hit()
-	if body.is_in_group("PowerUp"):
+	if body.is_in_group("powerup"):
 		$Sounds/sfxGem.play()
 		body.queue_free()
 		Global.health += 3

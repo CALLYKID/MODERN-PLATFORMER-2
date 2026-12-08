@@ -1,8 +1,8 @@
 [gd_scene format=4 uid="uid://c8od8n5a3n3q7"]
 
-[ext_resource type="PackedScene" uid="uid://c0uw4pncvvolg" path="res://Components/scrolling_background.tscn" id="1_gwi7b"]
+[ext_resource type="PackedScene" uid="uid://c0uw4pncvvolg" path="res://modern-platformer/Components/scrolling_background.tscn" id="1_gwi7b"]
 [ext_resource type="Texture2D" uid="uid://cwpcxv76c44ps" path="res://Art/Platformer assets/Spritesheets/spritesheet-tiles-default.png" id="2_rm1v0"]
-[ext_resource type="PackedScene" uid="uid://bu4kihf4681j4" path="res://Components/player.tscn" id="3_rm1v0"]
+[ext_resource type="PackedScene" uid="uid://bu4kihf4681j4" path="res://modern-platformer/Components/player.tscn" id="3_rm1v0"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_sojq8"]
 texture = ExtResource("2_rm1v0")

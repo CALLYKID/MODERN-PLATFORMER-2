@@ -1,0 +1,20 @@
+[gd_scene format=3 uid="uid://bah4vu4cpugul"]
+
+[ext_resource type="Texture2D" uid="uid://w78qexxonesh" path="res://Art/Platformer assets/Sprites/Tiles/Default/heart.png" id="1_rtwuw"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_jmpqu"]
+radius = 13.946325
+
+[node name="Heart" type="Node2D" unique_id=1302112664]
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1426616070]
+position = Vector2(233.99998, 413.99997)
+scale = Vector2(1.6562501, 1.6562505)
+texture = ExtResource("1_rtwuw")
+
+[node name="Area2D" type="Area2D" parent="." unique_id=1441588978 groups=["heart"]]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=867533411 groups=["heart"]]
+position = Vector2(234, 411)
+scale = Vector2(2, 2)
+shape = SubResource("CircleShape2D_jmpqu")

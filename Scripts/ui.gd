@@ -51,6 +51,7 @@ func update_current_hearts():
 	
 	if Global.Active_power_up == true:
 		$InGame/Hearts/PowerHearts.visible = true
+		$InGame/Hearts/NormalHearts.visible = false
 	else:
 		$InGame/Hearts/PowerHearts.visible = false
 

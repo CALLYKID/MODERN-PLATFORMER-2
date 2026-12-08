@@ -3,9 +3,9 @@
 [ext_resource type="PackedScene" uid="uid://bu4kihf4681j4" path="res://Components/player.tscn" id="1_hi7j2"]
 [ext_resource type="PackedScene" uid="uid://c0uw4pncvvolg" path="res://Components/scrolling_background.tscn" id="1_lvfns"]
 [ext_resource type="Texture2D" uid="uid://cwpcxv76c44ps" path="res://Art/Platformer assets/Spritesheets/spritesheet-tiles-default.png" id="2_sojq8"]
-[ext_resource type="Texture2D" uid="uid://w78qexxonesh" path="res://Art/Platformer assets/Sprites/Tiles/Default/heart.png" id="4_ik1yt"]
-[ext_resource type="Texture2D" uid="uid://dvr6kdk0dj0j7" path="res://Art/Platformer assets/Vector/Tiles/coin_gold.svg" id="5_b7vm3"]
-[ext_resource type="Texture2D" uid="uid://ckg3n84hankd" path="res://Art/Platformer assets/Sprites/Tiles/Double/gem_yellow.png" id="6_gni6d"]
+[ext_resource type="PackedScene" uid="uid://bah4vu4cpugul" path="res://Components/heart.tscn" id="4_gni6d"]
+[ext_resource type="PackedScene" uid="uid://dpx6myebl0rof" path="res://Components/coin.tscn" id="5_3lrk7"]
+[ext_resource type="PackedScene" uid="uid://bq31tb0ulqras" path="res://Components/power_up.tscn" id="6_y3aq0"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_hi7j2"]
 texture = ExtResource("2_sojq8")
@@ -116,12 +116,6 @@ size = Vector2(309, 13)
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_2sh20"]
 size = Vector2(9.545455, 22.954544)
 
-[sub_resource type="CircleShape2D" id="CircleShape2D_jmpqu"]
-radius = 13.946325
-
-[sub_resource type="CircleShape2D" id="CircleShape2D_aqf4a"]
-radius = 19.235384
-
 [node name="LevelOne" type="Node2D" unique_id=2114865742]
 
 [node name="Map" type="Node2D" parent="." unique_id=642287900]
@@ -188,44 +182,10 @@ shape = SubResource("RectangleShape2D_2sh20")
 [node name="Player" parent="." unique_id=2132841372 instance=ExtResource("1_hi7j2")]
 position = Vector2(74, 385)
 
-[node name="Heart" type="Node2D" parent="." unique_id=380839868]
+[node name="heart" parent="." unique_id=1302112664 instance=ExtResource("4_gni6d")]
 
-[node name="Sprite2D" type="Sprite2D" parent="Heart" unique_id=2035955362]
-position = Vector2(233.99998, 413.99997)
-scale = Vector2(1.6562501, 1.6562505)
-texture = ExtResource("4_ik1yt")
-
-[node name="Area2D" type="Area2D" parent="Heart" unique_id=1861762220 groups=["heart"]]
-
-[node name="CollisionShape2D" type="CollisionShape2D" parent="Heart/Area2D" unique_id=866008114]
-position = Vector2(234, 411)
-scale = Vector2(2, 2)
-shape = SubResource("CircleShape2D_jmpqu")
-
-[node name="Coin" type="Node2D" parent="." unique_id=1937608062]
+[node name="Coin" parent="." unique_id=1666899547 instance=ExtResource("5_3lrk7")]
 position = Vector2(120, 0)
 
-[node name="Sprite2D" type="Sprite2D" parent="Coin" unique_id=348338665]
-position = Vector2(233.99998, 413.99997)
-scale = Vector2(1.6562501, 1.6562505)
-texture = ExtResource("5_b7vm3")
-
-[node name="Area2D" type="Area2D" parent="Coin" unique_id=339475343 groups=["heart"]]
-
-[node name="CollisionShape2D" type="CollisionShape2D" parent="Coin/Area2D" unique_id=996526793 groups=["coin"]]
-position = Vector2(234, 411)
-scale = Vector2(2, 2)
-shape = SubResource("CircleShape2D_jmpqu")
-
-[node name="PowerUp" type="RigidBody2D" parent="." unique_id=2001552928]
+[node name="PowerUp" parent="." unique_id=742930184 instance=ExtResource("6_y3aq0")]
 position = Vector2(296, -88)
-
-[node name="Sprite2D" type="Sprite2D" parent="PowerUp" unique_id=772539097]
-position = Vector2(224.99998, 417)
-scale = Vector2(1.6562501, 1.6562505)
-texture = ExtResource("6_gni6d")
-
-[node name="CollisionShape2D" type="CollisionShape2D" parent="PowerUp" unique_id=848537439]
-position = Vector2(208, 384)
-scale = Vector2(3, 3)
-shape = SubResource("CircleShape2D_aqf4a")

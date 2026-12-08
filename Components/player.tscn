@@ -3,10 +3,16 @@
 [ext_resource type="Texture2D" uid="uid://du5bjk0myyn2k" path="res://Art/Platformer assets/Spritesheets/spritesheet-characters-default.png" id="1_d7wup"]
 [ext_resource type="Script" uid="uid://cmdjy2x005g6x" path="res://Scripts/player.gd" id="1_i5ovi"]
 [ext_resource type="AudioStream" uid="uid://dyhb734ph32kc" path="res://Art/Platformer assets/Sounds/sfx_coin.ogg" id="2_4qqls"]
+[ext_resource type="Texture2D" uid="uid://b1wvdlwiwyyln" path="res://Art/Platformer assets/Sprites/Characters/Default/character_yellow_idle.png" id="3_jorlj"]
 [ext_resource type="AudioStream" uid="uid://h43sh5s6o473" path="res://Art/Platformer assets/Sounds/sfx_gem.ogg" id="3_n7csw"]
+[ext_resource type="Texture2D" uid="uid://d0vmx64xcc58q" path="res://Art/Platformer assets/Sprites/Characters/Default/character_yellow_hit.png" id="3_tujrf"]
+[ext_resource type="Texture2D" uid="uid://c1ebudeby7aj4" path="res://Art/Platformer assets/Sprites/Characters/Default/character_yellow_front.png" id="4_k0eeu"]
 [ext_resource type="AudioStream" uid="uid://dfu5v0wyl5uli" path="res://Art/Platformer assets/Sounds/sfx_hurt.ogg" id="4_kne5a"]
+[ext_resource type="Texture2D" uid="uid://bnpohmbyp7fml" path="res://Art/Platformer assets/Sprites/Characters/Default/character_yellow_walk_a.png" id="5_7mcrh"]
 [ext_resource type="AudioStream" uid="uid://v10c76p6bcuu" path="res://Art/Platformer assets/Sounds/sfx_jump.ogg" id="5_i5ovi"]
+[ext_resource type="Texture2D" uid="uid://bfbme4w1dd58e" path="res://Art/Platformer assets/Sprites/Characters/Default/character_yellow_jump.png" id="6_cc6s6"]
 [ext_resource type="AudioStream" uid="uid://dkllj4a2pgaqs" path="res://Art/Platformer assets/Sounds/sfx_bump.ogg" id="6_jorlj"]
+[ext_resource type="Texture2D" uid="uid://rkmhqt0d7qo5" path="res://Art/Platformer assets/Sprites/Characters/Default/character_yellow_walk_b.png" id="8_g30h7"]
 
 [sub_resource type="Animation" id="Animation_ik1yt"]
 length = 0.001
@@ -114,35 +120,35 @@ animations = [{
 "speed": 5.0
 }]
 
-[sub_resource type="AtlasTexture" id="AtlasTexture_62atx"]
-atlas = ExtResource("1_d7wup")
-region = Rect2(640, 640, 128, 128)
+[sub_resource type="AtlasTexture" id="AtlasTexture_y58bs"]
+atlas = ExtResource("3_tujrf")
+region = Rect2(0, 0, 128, 128)
 
-[sub_resource type="AtlasTexture" id="AtlasTexture_el6qx"]
-atlas = ExtResource("1_d7wup")
-region = Rect2(512, 640, 128, 128)
+[sub_resource type="AtlasTexture" id="AtlasTexture_t68m8"]
+atlas = ExtResource("4_k0eeu")
+region = Rect2(0, 0, 128, 128)
 
-[sub_resource type="AtlasTexture" id="AtlasTexture_wi0ml"]
-atlas = ExtResource("1_d7wup")
-region = Rect2(128, 768, 128, 128)
+[sub_resource type="AtlasTexture" id="AtlasTexture_4a734"]
+atlas = ExtResource("5_7mcrh")
+region = Rect2(0, 0, 128, 128)
 
-[sub_resource type="AtlasTexture" id="AtlasTexture_aowtu"]
-atlas = ExtResource("1_d7wup")
-region = Rect2(0, 768, 128, 128)
+[sub_resource type="AtlasTexture" id="AtlasTexture_7cf6q"]
+atlas = ExtResource("6_cc6s6")
+region = Rect2(0, 0, 128, 128)
 
-[sub_resource type="AtlasTexture" id="AtlasTexture_vee5s"]
-atlas = ExtResource("1_d7wup")
-region = Rect2(768, 640, 128, 128)
+[sub_resource type="AtlasTexture" id="AtlasTexture_b87cb"]
+atlas = ExtResource("3_jorlj")
+region = Rect2(0, 0, 128, 128)
 
-[sub_resource type="AtlasTexture" id="AtlasTexture_nvdnq"]
-atlas = ExtResource("1_d7wup")
-region = Rect2(256, 768, 128, 128)
+[sub_resource type="AtlasTexture" id="AtlasTexture_kq52r"]
+atlas = ExtResource("8_g30h7")
+region = Rect2(0, 0, 128, 128)
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_ccvv3"]
 animations = [{
 "frames": [{
 "duration": 1.0,
-"texture": SubResource("AtlasTexture_62atx")
+"texture": SubResource("AtlasTexture_y58bs")
 }],
 "loop": 1,
 "name": &"gameOver",
@@ -150,7 +156,7 @@ animations = [{
 }, {
 "frames": [{
 "duration": 1.0,
-"texture": SubResource("AtlasTexture_el6qx")
+"texture": SubResource("AtlasTexture_t68m8")
 }],
 "loop": 1,
 "name": &"idle",
@@ -158,7 +164,7 @@ animations = [{
 }, {
 "frames": [{
 "duration": 1.0,
-"texture": SubResource("AtlasTexture_wi0ml")
+"texture": SubResource("AtlasTexture_4a734")
 }],
 "loop": 1,
 "name": &"inAirDown",
@@ -166,7 +172,7 @@ animations = [{
 }, {
 "frames": [{
 "duration": 1.0,
-"texture": SubResource("AtlasTexture_aowtu")
+"texture": SubResource("AtlasTexture_7cf6q")
 }],
 "loop": 1,
 "name": &"inAirUp",
@@ -174,10 +180,10 @@ animations = [{
 }, {
 "frames": [{
 "duration": 1.0,
-"texture": SubResource("AtlasTexture_vee5s")
+"texture": SubResource("AtlasTexture_b87cb")
 }, {
 "duration": 1.0,
-"texture": SubResource("AtlasTexture_nvdnq")
+"texture": SubResource("AtlasTexture_kq52r")
 }],
 "loop": 1,
 "name": &"walking",
@@ -281,8 +287,7 @@ metadata/_edit_use_anchors_ = true
 [node name="AnimatedSprite2DPowerUp" type="AnimatedSprite2D" parent="body" unique_id=910735469]
 visible = false
 sprite_frames = SubResource("SpriteFrames_ccvv3")
-animation = &"walking"
-frame_progress = 0.16625494
+animation = &"gameOver"
 
 [node name="AnimationPlayerHurting" type="AnimationPlayer" parent="body" unique_id=550343808]
 libraries/ = SubResource("AnimationLibrary_y3aq0")
