@@ -6,9 +6,10 @@
 [ext_resource type="Texture2D" uid="uid://d2blgne7uux6d" path="res://Art/Platformer assets/Sprites/Backgrounds/Default/background_fade_hills.png" id="3_kry3j"]
 [ext_resource type="Texture2D" uid="uid://cwpcxv76c44ps" path="res://Art/Platformer assets/Spritesheets/spritesheet-tiles-default.png" id="4_jjvhh"]
 [ext_resource type="Texture2D" uid="uid://ddl3o2du3plhh" path="res://Art/kenney_ui-pack/PNG/Blue/Default/button_rectangle_border.png" id="5_kry3j"]
-[ext_resource type="Texture2D" uid="uid://dqf5kpt5v4wmt" path="res://Art/Platformer assets/Sprites/Tiles/Double/heart.png" id="6_344ge"]
-[ext_resource type="Texture2D" uid="uid://ly0ofinejvrg" path="res://Art/Platformer assets/Sprites/Tiles/Default/gem_yellow.png" id="7_ynf5e"]
-[ext_resource type="Texture2D" uid="uid://ded4btwu1e2r7" path="res://Art/Platformer assets/Sprites/Tiles/Default/coin_gold.png" id="8_hptm8"]
+[ext_resource type="Texture2D" uid="uid://b2qheu6h76ks6" path="res://Art/Platformer assets/Vector/Tiles/heart.svg" id="7_hptm8"]
+[ext_resource type="Texture2D" uid="uid://ct68md101qw3x" path="res://Art/Platformer assets/Vector/Tiles/gem_yellow.svg" id="8_d1ilt"]
+[ext_resource type="Texture2D" uid="uid://ckg3n84hankd" path="res://Art/Platformer assets/Sprites/Tiles/Double/gem_yellow.png" id="9_hptm8"]
+[ext_resource type="Texture2D" uid="uid://dvr6kdk0dj0j7" path="res://Art/Platformer assets/Vector/Tiles/coin_gold.svg" id="10_hptm8"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_kry3j"]
 texture = ExtResource("4_jjvhh")
@@ -610,42 +611,41 @@ theme_override_styles/focus = SubResource("StyleBoxFlat_6bp64")
 [node name="H1" type="Sprite2D" parent="UI/InGame/Hearts/NormalHearts" unique_id=523681704]
 position = Vector2(70, 62)
 scale = Vector2(1.5, 1.5)
-texture = ExtResource("6_344ge")
+texture = ExtResource("7_hptm8")
 
 [node name="H2" type="Sprite2D" parent="UI/InGame/Hearts/NormalHearts" unique_id=271926509]
 position = Vector2(201.00002, 62.000004)
 scale = Vector2(1.5, 1.5)
-texture = ExtResource("6_344ge")
+texture = ExtResource("7_hptm8")
 
 [node name="H3" type="Sprite2D" parent="UI/InGame/Hearts/NormalHearts" unique_id=1654052664]
 position = Vector2(341, 62)
 scale = Vector2(1.5, 1.5)
-texture = ExtResource("6_344ge")
+texture = ExtResource("7_hptm8")
 
 [node name="PowerHearts" type="Node2D" parent="UI/InGame/Hearts" unique_id=719784628]
-visible = false
 
 [node name="H1" type="Sprite2D" parent="UI/InGame/Hearts/PowerHearts" unique_id=1390169236]
-position = Vector2(70, 62)
-scale = Vector2(2, 2)
-texture = ExtResource("7_ynf5e")
+position = Vector2(65, 62)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("8_d1ilt")
 
 [node name="H2" type="Sprite2D" parent="UI/InGame/Hearts/PowerHearts" unique_id=46316318]
-position = Vector2(241, 62)
-scale = Vector2(2, 2)
-texture = ExtResource("7_ynf5e")
+position = Vector2(170, 62)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("8_d1ilt")
 
 [node name="H3" type="Sprite2D" parent="UI/InGame/Hearts/PowerHearts" unique_id=1315832993]
-position = Vector2(399, 62)
-scale = Vector2(2, 2)
-texture = ExtResource("7_ynf5e")
+position = Vector2(275, 62)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("9_hptm8")
 
 [node name="TextCounter" type="Node2D" parent="UI/InGame" unique_id=438355070]
 
 [node name="Sprite2D" type="Sprite2D" parent="UI/InGame/TextCounter" unique_id=765607203]
 position = Vector2(988, 57)
-scale = Vector2(2, 2)
-texture = ExtResource("8_hptm8")
+scale = Vector2(0.65, 0.65)
+texture = ExtResource("10_hptm8")
 
 [node name="Label" type="Label" parent="UI/InGame/TextCounter" unique_id=710668118]
 offset_left = 752.0

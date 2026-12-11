@@ -1,0 +1,30 @@
+[gd_scene format=3 uid="uid://bad2i06380kjx"]
+
+[ext_resource type="Script" uid="uid://cckfll48qr7d8" path="res://Scripts/block.gd" id="1_rso8r"]
+[ext_resource type="Texture2D" uid="uid://dpapsifaxbb37" path="res://Art/Platformer assets/Sprites/Tiles/Default/block_exclamation_active.png" id="1_xaepo"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_lekp7"]
+size = Vector2(28, 28)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_6wwi1"]
+size = Vector2(54, 10)
+
+[node name="powerBlock" type="CharacterBody2D" unique_id=663801494]
+script = ExtResource("1_rso8r")
+is_power_block = true
+metadata/_edit_group_ = true
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=177423788]
+texture = ExtResource("1_xaepo")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1389439565]
+scale = Vector2(2, 2)
+shape = SubResource("RectangleShape2D_lekp7")
+
+[node name="Area2D" type="Area2D" parent="." unique_id=210484248]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=1404517300]
+position = Vector2(0, 26)
+shape = SubResource("RectangleShape2D_6wwi1")
+
+[connection signal="area_entered" from="Area2D" to="." method="_on_area_2d_area_entered"]

@@ -74,6 +74,7 @@ func _process(delta):
 		Global.Active_power_up = true
 		player_sprite = player_sprite_powered_up
 		speed = 400.0
+		jump_velocity = -900.0
 		$body/AnimatedSprite2D.visible = false
 		player_sprite.visible = true
 	else:

@@ -8,13 +8,11 @@ radius = 13.946325
 [node name="Coin" type="Node2D" unique_id=1666899547]
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=1764847279 groups=["coin"]]
-position = Vector2(233.99998, 413.99997)
 scale = Vector2(1.6562501, 1.6562505)
 texture = ExtResource("1_awa1v")
 
 [node name="Area2D" type="Area2D" parent="." unique_id=243271940 groups=["coin"]]
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=1336985787 groups=["coin"]]
-position = Vector2(234, 411)
 scale = Vector2(2, 2)
 shape = SubResource("CircleShape2D_jmpqu")

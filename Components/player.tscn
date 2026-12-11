@@ -250,6 +250,9 @@ height = 28.0
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_jmpqu"]
 size = Vector2(19, 2)
 
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_tujrf"]
+size = Vector2(27.5, 5.75)
+
 [sub_resource type="CapsuleShape2D" id="CapsuleShape2D_d7wup"]
 radius = 7.9999995
 height = 27.42857
@@ -302,7 +305,7 @@ scale = Vector2(3.5, 3.5)
 shape = SubResource("CapsuleShape2D_jmpqu")
 debug_color = Color(0.93986964, 0.2251398, 0.26579687, 0.41960785)
 
-[node name="Area2DFeet" type="Area2D" parent="areas" unique_id=1673640591]
+[node name="Area2DFeet" type="Area2D" parent="areas" unique_id=1673640591 groups=["Feet"]]
 position = Vector2(113, 55)
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="areas/Area2DFeet" unique_id=1974715806]
@@ -310,13 +313,13 @@ position = Vector2(-109, 4)
 scale = Vector2(2, 2)
 shape = SubResource("RectangleShape2D_jmpqu")
 
-[node name="Area2DHead" type="Area2D" parent="areas" unique_id=1597370550]
+[node name="Area2DHead" type="Area2D" parent="areas" unique_id=1597370550 groups=["head"]]
 position = Vector2(0, -24)
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="areas/Area2DHead" unique_id=809448672 groups=["Head"]]
-position = Vector2(6, -2)
+[node name="CollisionShape2D" type="CollisionShape2D" parent="areas/Area2DHead" unique_id=809448672 groups=["head"]]
+position = Vector2(5.5, -0.25)
 scale = Vector2(2, 2)
-shape = SubResource("RectangleShape2D_jmpqu")
+shape = SubResource("RectangleShape2D_tujrf")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=340529542 groups=["Feet"]]
 position = Vector2(4.9999995, 15.999999)

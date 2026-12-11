@@ -1,0 +1,28 @@
+[gd_scene format=3 uid="uid://7818f32ttbqe"]
+
+[ext_resource type="Script" uid="uid://cckfll48qr7d8" path="res://Scripts/block.gd" id="1_0gg7d"]
+[ext_resource type="Texture2D" uid="uid://djk3igsnk3yum" path="res://Art/Platformer assets/Sprites/Tiles/Default/block_yellow.png" id="1_wt62a"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_lekp7"]
+size = Vector2(28, 28)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_6wwi1"]
+size = Vector2(54, 10)
+
+[node name="basicBlock" type="CharacterBody2D" unique_id=406517883]
+script = ExtResource("1_0gg7d")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=2116620334]
+texture = ExtResource("1_wt62a")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1833024537]
+scale = Vector2(2, 2)
+shape = SubResource("RectangleShape2D_lekp7")
+
+[node name="Area2D" type="Area2D" parent="." unique_id=708883025]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=339446481]
+position = Vector2(0, 26)
+shape = SubResource("RectangleShape2D_6wwi1")
+
+[connection signal="area_entered" from="Area2D" to="." method="_on_area_2d_area_entered"]

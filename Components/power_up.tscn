@@ -8,9 +8,7 @@ radius = 34.0
 [node name="PowerUp" type="RigidBody2D" unique_id=742930184 groups=["powerup"]]
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=435093284]
-position = Vector2(224.99998, 417)
 texture = ExtResource("1_ihyc6")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=548776415]
-position = Vector2(225, 418)
 shape = SubResource("CircleShape2D_aqf4a")
