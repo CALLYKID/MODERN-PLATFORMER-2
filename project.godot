@@ -14,9 +14,14 @@ config/name="Modern Platformer 2"
 run/main_scene="uid://bvffxpp5fpn1"
 config/features=PackedStringArray("4.7", "Forward Plus")
 
+[audio]
+
+buses/default_bus_layout=""
+
 [autoload]
 
 Global="*uid://8eur72kls4h7"
+MusicPlayer="*uid://c25mvdkhc5dsn"
 
 [display]
 

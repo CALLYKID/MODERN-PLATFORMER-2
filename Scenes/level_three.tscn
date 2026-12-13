@@ -3,6 +3,12 @@
 [ext_resource type="PackedScene" uid="uid://c0uw4pncvvolg" path="res://Components/scrolling_background.tscn" id="1_gwi7b"]
 [ext_resource type="Texture2D" uid="uid://cwpcxv76c44ps" path="res://Art/Platformer assets/Spritesheets/spritesheet-tiles-default.png" id="2_rm1v0"]
 [ext_resource type="PackedScene" uid="uid://bu4kihf4681j4" path="res://Components/player.tscn" id="3_rm1v0"]
+[ext_resource type="PackedScene" uid="uid://cbcqv6yrccc6i" path="res://Components/spike_enemy.tscn" id="4_nljgw"]
+[ext_resource type="PackedScene" uid="uid://bah4vu4cpugul" path="res://Components/heart.tscn" id="5_qfl2u"]
+[ext_resource type="PackedScene" uid="uid://bdj8078usi8rs" path="res://Components/strong_slime.tscn" id="6_hbnvb"]
+[ext_resource type="PackedScene" uid="uid://bae1nmcujsq3o" path="res://Components/basic_slime.tscn" id="7_q5s3g"]
+[ext_resource type="PackedScene" uid="uid://dpx6myebl0rof" path="res://Components/coin.tscn" id="8_5coyv"]
+[ext_resource type="PackedScene" uid="uid://bca6766i0u5ry" path="res://Components/bee_enemy.tscn" id="9_qfl2u"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_sojq8"]
 texture = ExtResource("2_rm1v0")
@@ -119,6 +125,14 @@ size = Vector2(619, 997)
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_2sh20"]
 size = Vector2(9.545455, 22.954544)
 
+[sub_resource type="LabelSettings" id="LabelSettings_jmpqu"]
+font_size = 100
+font_color = Color(1, 0.48452926, 0.65762776, 1)
+outline_size = 12
+outline_color = Color(0.44262034, 2.6471912e-07, 0.20358467, 1)
+shadow_size = 10
+shadow_color = Color(0.90628755, 0.5611672, 0.18979558, 0.8156863)
+
 [node name="LevelThree" type="Node2D" unique_id=2114865742]
 
 [node name="Map" type="Node2D" parent="." unique_id=642287900]
@@ -173,3 +187,62 @@ shape = SubResource("RectangleShape2D_2sh20")
 
 [node name="Player" parent="." unique_id=2132841372 instance=ExtResource("3_rm1v0")]
 position = Vector2(34, 389)
+
+[node name="spikeEnemy" parent="." unique_id=1300329891 instance=ExtResource("4_nljgw")]
+position = Vector2(1212, 381)
+
+[node name="spikeEnemy2" parent="." unique_id=2135601022 instance=ExtResource("4_nljgw")]
+position = Vector2(1504, 370)
+
+[node name="spikeEnemy3" parent="." unique_id=248948750 instance=ExtResource("4_nljgw")]
+position = Vector2(1811, 384)
+
+[node name="Heart" parent="." unique_id=1302112664 instance=ExtResource("5_qfl2u")]
+position = Vector2(1348, 387)
+
+[node name="Heart2" parent="." unique_id=981153476 instance=ExtResource("5_qfl2u")]
+position = Vector2(2052, 404)
+
+[node name="strongSlime" parent="." unique_id=643599985 instance=ExtResource("6_hbnvb")]
+position = Vector2(726, 395)
+
+[node name="endPoint" type="Node2D" parent="strongSlime" unique_id=1473714443]
+position = Vector2(-193, 17)
+
+[node name="basicSlime" parent="." unique_id=840239033 instance=ExtResource("7_q5s3g")]
+position = Vector2(395, 395)
+
+[node name="endPoint" type="Node2D" parent="basicSlime" unique_id=1722050637]
+position = Vector2(-193, 17)
+
+[node name="Coin" parent="." unique_id=1666899547 instance=ExtResource("8_5coyv")]
+position = Vector2(2323, 384)
+scale = Vector2(0.45, 0.45)
+
+[node name="Coin2" parent="." unique_id=1338307942 instance=ExtResource("8_5coyv")]
+position = Vector2(2431, 384)
+scale = Vector2(0.45, 0.45)
+
+[node name="Coin3" parent="." unique_id=466945908 instance=ExtResource("8_5coyv")]
+position = Vector2(2536, 381)
+scale = Vector2(0.45, 0.45)
+
+[node name="beeEnemy" parent="." unique_id=1603463815 instance=ExtResource("9_qfl2u")]
+position = Vector2(1574, 232)
+scale = Vector2(1, 1)
+
+[node name="beeEnemy2" parent="." unique_id=1559402968 instance=ExtResource("9_qfl2u")]
+position = Vector2(1193, 210)
+scale = Vector2(1, 1)
+
+[node name="beeEnemy3" parent="." unique_id=587455321 instance=ExtResource("9_qfl2u")]
+position = Vector2(1889, 227)
+scale = Vector2(1, 1)
+
+[node name="Label" type="Label" parent="." unique_id=565035920]
+offset_left = 2540.0
+offset_top = 111.0
+offset_right = 3064.0
+offset_bottom = 248.0
+text = "YOU WIN!!!"
+label_settings = SubResource("LabelSettings_jmpqu")

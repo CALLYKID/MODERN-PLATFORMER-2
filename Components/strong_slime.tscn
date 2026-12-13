@@ -35,7 +35,7 @@ tracks/0/keys = {
 
 [sub_resource type="Animation" id="Animation_tgw3l"]
 resource_name = "hurting"
-length = 0.39999999999999997
+length = 0.4
 tracks/0/type = "value"
 tracks/0/imported = false
 tracks/0/enabled = true
@@ -93,6 +93,7 @@ offset_left = -32.666668
 offset_top = -25.999996
 offset_right = 33.333332
 offset_bottom = 30.00002
+color = Color(1, 1, 1, 0)
 
 [node name="AnimationPlayer" type="AnimationPlayer" parent="AnimatedSprite2D" unique_id=1460290097]
 libraries/ = SubResource("AnimationLibrary_62atx")

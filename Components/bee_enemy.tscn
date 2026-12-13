@@ -1,0 +1,69 @@
+[gd_scene format=3 uid="uid://bca6766i0u5ry"]
+
+[ext_resource type="Script" uid="uid://dno8djftdi5x" path="res://Scripts/bee_enemy.gd" id="1_3mcl1"]
+[ext_resource type="Texture2D" uid="uid://77b35oo0cjqy" path="res://Art/Platformer assets/Sprites/Enemies/Double/bee_a.png" id="2_jrjdx"]
+[ext_resource type="Texture2D" uid="uid://bwbe4wrb35btp" path="res://Art/Platformer assets/Sprites/Enemies/Double/bee_b.png" id="3_idha4"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ep8vc"]
+atlas = ExtResource("2_jrjdx")
+region = Rect2(0, 0, 128, 128)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_tgw3l"]
+atlas = ExtResource("3_idha4")
+region = Rect2(0, 0, 128, 128)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_aqf4a"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ep8vc")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_tgw3l")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_hw0hb"]
+size = Vector2(101, 57)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_lekp7"]
+size = Vector2(83.07693, 18.46155)
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_jmpqu"]
+radius = 280.06763
+
+[node name="beeEnemy" type="CharacterBody2D" unique_id=1603463815 groups=["enemy"]]
+scale = Vector2(0.65, 0.65)
+collision_layer = 2
+collision_mask = 2
+script = ExtResource("1_3mcl1")
+speed = 250.0
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=2114251463]
+sprite_frames = SubResource("SpriteFrames_aqf4a")
+autoplay = "default"
+frame_progress = 0.72213197
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1590045867]
+position = Vector2(-3.0769234, 9.23077)
+shape = SubResource("RectangleShape2D_hw0hb")
+
+[node name="Area2D" type="Area2D" parent="." unique_id=397716358]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=1202393046]
+position = Vector2(-1.5384617, -29.23077)
+shape = SubResource("RectangleShape2D_lekp7")
+
+[node name="Area2DDetection" type="Area2D" parent="." unique_id=2130631126]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2DDetection" unique_id=1201288258]
+shape = SubResource("CircleShape2D_jmpqu")
+
+[connection signal="area_entered" from="Area2D" to="." method="_on_area_2d_area_entered"]
+[connection signal="body_entered" from="Area2D" to="." method="_on_area_2d_body_entered"]
+[connection signal="body_exited" from="Area2D" to="." method="_on_area_2d_body_exited"]
+[connection signal="body_entered" from="Area2DDetection" to="." method="_on_area_2d_detection_body_entered"]
+[connection signal="body_exited" from="Area2DDetection" to="." method="_on_area_2d_detection_body_exited"]

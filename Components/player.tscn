@@ -246,8 +246,8 @@ _data = {
 }
 
 [sub_resource type="CapsuleShape2D" id="CapsuleShape2D_jmpqu"]
-radius = 10.8571415
-height = 29.142857
+radius = 9.714285
+height = 25.714283
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_jmpqu"]
 size = Vector2(19, 2)
@@ -256,10 +256,11 @@ size = Vector2(19, 2)
 size = Vector2(27.5, 5.75)
 
 [sub_resource type="CapsuleShape2D" id="CapsuleShape2D_d7wup"]
-radius = 7.9999995
-height = 27.42857
+radius = 9.428572
+height = 26.285713
 
 [node name="Player" type="CharacterBody2D" unique_id=2132841372 groups=["Player"]]
+z_index = 5
 script = ExtResource("1_i5ovi")
 
 [node name="effects" type="Node2D" parent="." unique_id=1813990349]
@@ -308,6 +309,7 @@ collision_layer = 3
 collision_mask = 3
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="areas/Area2DHitBox" unique_id=1433269621 groups=["Feet"]]
+z_index = 5
 position = Vector2(4.9999995, 15.999999)
 scale = Vector2(3.5, 3.5)
 shape = SubResource("CapsuleShape2D_jmpqu")

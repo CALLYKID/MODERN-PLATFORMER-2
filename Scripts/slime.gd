@@ -19,7 +19,7 @@ func _ready():
 
 func _physics_process(delta):
 	velocity.y+= gravity * delta
-	if global_position.distance_to(current_target) < 5:
+	if abs(global_position.x - current_target.x) < 5:
 		if current_target == end_point:
 			current_target = start_point
 		else:

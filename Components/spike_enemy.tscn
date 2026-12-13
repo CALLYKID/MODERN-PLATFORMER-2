@@ -35,14 +35,12 @@ collision_mask = 2
 script = ExtResource("1_v1nk3")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1791265951]
-position = Vector2(347, 212)
 scale = Vector2(1.5, 1.5)
 sprite_frames = SubResource("SpriteFrames_jmpqu")
 autoplay = "default"
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=963955206]
-position = Vector2(348, 214)
 shape = SubResource("CircleShape2D_jmpqu")
 
 [node name="endPoint" type="Node2D" parent="." unique_id=1068087284]
-position = Vector2(0, 100)
+position = Vector2(0, 155)
