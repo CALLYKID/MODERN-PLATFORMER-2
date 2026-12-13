@@ -5,6 +5,9 @@
 [ext_resource type="Texture2D" uid="uid://cwpcxv76c44ps" path="res://Art/Platformer assets/Spritesheets/spritesheet-tiles-default.png" id="2_sojq8"]
 [ext_resource type="PackedScene" uid="uid://7818f32ttbqe" path="res://Components/basic_block.tscn" id="4_b7vm3"]
 [ext_resource type="PackedScene" uid="uid://bad2i06380kjx" path="res://Components/power_block.tscn" id="5_gni6d"]
+[ext_resource type="PackedScene" uid="uid://cbcqv6yrccc6i" path="res://Components/spike_enemy.tscn" id="6_gni6d"]
+[ext_resource type="Texture2D" uid="uid://77b35oo0cjqy" path="res://Art/Platformer assets/Sprites/Enemies/Double/bee_a.png" id="7_y3aq0"]
+[ext_resource type="Texture2D" uid="uid://bwbe4wrb35btp" path="res://Art/Platformer assets/Sprites/Enemies/Double/bee_b.png" id="8_ys0qe"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_hi7j2"]
 texture = ExtResource("2_sojq8")
@@ -59,7 +62,8 @@ texture_region_size = Vector2i(64, 64)
 
 [sub_resource type="TileSet" id="TileSet_jmpqu"]
 tile_size = Vector2i(64, 64)
-physics_layer_0/collision_layer = 1
+physics_layer_0/collision_layer = 3
+physics_layer_0/collision_mask = 3
 sources/0 = SubResource("TileSetAtlasSource_hi7j2")
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_sojq8"]
@@ -118,6 +122,31 @@ size = Vector2(309, 13)
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_2sh20"]
 size = Vector2(9.545455, 22.954544)
 
+[sub_resource type="AtlasTexture" id="AtlasTexture_ep8vc"]
+atlas = ExtResource("7_y3aq0")
+region = Rect2(0, 0, 128, 128)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_tgw3l"]
+atlas = ExtResource("8_ys0qe")
+region = Rect2(0, 0, 128, 128)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_aqf4a"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ep8vc")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_tgw3l")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_hw0hb"]
+size = Vector2(101, 65)
+
 [node name="LevelOne" type="Node2D" unique_id=2114865742]
 
 [node name="Map" type="Node2D" parent="." unique_id=642287900]
@@ -163,6 +192,8 @@ scale = Vector2(25, 25)
 shape = SubResource("RectangleShape2D_aqf4a")
 
 [node name="OneWayStaticBody" type="StaticBody2D" parent="Map/Collisions" unique_id=677043931]
+collision_layer = 3
+collision_mask = 3
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Map/Collisions/OneWayStaticBody" unique_id=441402206]
 position = Vector2(519.75, 398)
@@ -182,7 +213,8 @@ scale = Vector2(22, 22)
 shape = SubResource("RectangleShape2D_2sh20")
 
 [node name="Player" parent="." unique_id=2132841372 instance=ExtResource("1_hi7j2")]
-position = Vector2(74, 385)
+z_index = 5
+position = Vector2(200, 378)
 
 [node name="powerBlock" parent="." unique_id=663801494 instance=ExtResource("5_gni6d")]
 position = Vector2(950, 174)
@@ -192,3 +224,23 @@ position = Vector2(1628, 313)
 
 [node name="basicBlock2" parent="." unique_id=1580918472 instance=ExtResource("4_b7vm3")]
 position = Vector2(1815, 311)
+
+[node name="spikeEnemy" parent="." unique_id=1300329891 instance=ExtResource("6_gni6d")]
+position = Vector2(372, 42)
+
+[node name="spikeEnemy2" parent="." unique_id=1816167040 instance=ExtResource("6_gni6d")]
+position = Vector2(2009, 140)
+
+[node name="Enemy" type="CharacterBody2D" parent="." unique_id=865338461 groups=["enemy"]]
+collision_layer = 2
+collision_mask = 2
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="Enemy" unique_id=608490612]
+position = Vector2(302, 152)
+sprite_frames = SubResource("SpriteFrames_aqf4a")
+autoplay = "default"
+frame_progress = 0.72213197
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Enemy" unique_id=1856703581]
+position = Vector2(296.5, 172.5)
+shape = SubResource("RectangleShape2D_hw0hb")

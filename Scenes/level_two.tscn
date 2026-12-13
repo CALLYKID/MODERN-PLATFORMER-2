@@ -1,7 +1,7 @@
 [gd_scene format=4 uid="uid://dyquevhw4vomu"]
 
-[ext_resource type="PackedScene" uid="uid://bu4kihf4681j4" path="res://modern-platformer/Components/player.tscn" id="1_emxoy"]
-[ext_resource type="PackedScene" uid="uid://c0uw4pncvvolg" path="res://modern-platformer/Components/scrolling_background.tscn" id="1_ibwme"]
+[ext_resource type="PackedScene" uid="uid://bu4kihf4681j4" path="res://Components/player.tscn" id="1_emxoy"]
+[ext_resource type="PackedScene" uid="uid://c0uw4pncvvolg" path="res://Components/scrolling_background.tscn" id="1_ibwme"]
 [ext_resource type="Texture2D" uid="uid://cwpcxv76c44ps" path="res://Art/Platformer assets/Spritesheets/spritesheet-tiles-default.png" id="2_emxoy"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_hi7j2"]
@@ -57,7 +57,8 @@ texture_region_size = Vector2i(64, 64)
 
 [sub_resource type="TileSet" id="TileSet_jmpqu"]
 tile_size = Vector2i(64, 64)
-physics_layer_0/collision_layer = 1
+physics_layer_0/collision_layer = 3
+physics_layer_0/collision_mask = 3
 sources/0 = SubResource("TileSetAtlasSource_hi7j2")
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_sojq8"]
@@ -156,6 +157,8 @@ scale = Vector2(25, 25)
 shape = SubResource("RectangleShape2D_aqf4a")
 
 [node name="OneWayStaticBody" type="StaticBody2D" parent="Map/Collisions" unique_id=677043931]
+collision_layer = 3
+collision_mask = 3
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Map/Collisions/OneWayStaticBody" unique_id=441402206]
 position = Vector2(736.875, 273)

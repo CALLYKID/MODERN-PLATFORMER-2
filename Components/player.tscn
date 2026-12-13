@@ -13,6 +13,7 @@
 [ext_resource type="Texture2D" uid="uid://bfbme4w1dd58e" path="res://Art/Platformer assets/Sprites/Characters/Default/character_yellow_jump.png" id="6_cc6s6"]
 [ext_resource type="AudioStream" uid="uid://dkllj4a2pgaqs" path="res://Art/Platformer assets/Sounds/sfx_bump.ogg" id="6_jorlj"]
 [ext_resource type="Texture2D" uid="uid://rkmhqt0d7qo5" path="res://Art/Platformer assets/Sprites/Characters/Default/character_yellow_walk_b.png" id="8_g30h7"]
+[ext_resource type="Script" uid="uid://d1lbcbteeu25" path="res://Scripts/camera_2d.gd" id="9_k0eeu"]
 
 [sub_resource type="Animation" id="Animation_ik1yt"]
 length = 0.001
@@ -245,7 +246,8 @@ _data = {
 }
 
 [sub_resource type="CapsuleShape2D" id="CapsuleShape2D_jmpqu"]
-height = 28.0
+radius = 10.8571415
+height = 29.142857
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_jmpqu"]
 size = Vector2(19, 2)
@@ -280,10 +282,14 @@ sprite_frames = SubResource("SpriteFrames_jmpqu")
 animation = &"idle"
 
 [node name="ColorRect" type="ColorRect" parent="body/AnimatedSprite2D" unique_id=1516610489]
-offset_left = -33.0
-offset_top = -35.0
-offset_right = 46.0
-offset_bottom = 62.0
+anchors_preset = -1
+anchor_top = -0.0703125
+anchor_right = 0.1875
+anchor_bottom = 0.0859375
+offset_left = -45.0
+offset_top = -36.0
+offset_right = 34.0
+offset_bottom = 61.0
 color = Color(1, 1, 1, 0)
 metadata/_edit_use_anchors_ = true
 
@@ -298,6 +304,8 @@ libraries/ = SubResource("AnimationLibrary_y3aq0")
 [node name="areas" type="Node2D" parent="." unique_id=1505146763]
 
 [node name="Area2DHitBox" type="Area2D" parent="areas" unique_id=542560628]
+collision_layer = 3
+collision_mask = 3
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="areas/Area2DHitBox" unique_id=1433269621 groups=["Feet"]]
 position = Vector2(4.9999995, 15.999999)
@@ -329,6 +337,7 @@ debug_color = Color(0.33999, 0.62215894, 0, 0.41960785)
 
 [node name="Camera2D" type="Camera2D" parent="." unique_id=212672583]
 position_smoothing_enabled = true
+script = ExtResource("9_k0eeu")
 
 [node name="RayCast2D" type="RayCast2D" parent="." unique_id=901250181]
 

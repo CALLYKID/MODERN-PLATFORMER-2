@@ -1,0 +1,110 @@
+[gd_scene format=3 uid="uid://bdj8078usi8rs"]
+
+[ext_resource type="Script" uid="uid://c25kle631saf6" path="res://Scripts/slime.gd" id="1_lgmqa"]
+[ext_resource type="Texture2D" uid="uid://bpl6ab85dogb0" path="res://Art/Platformer assets/Vector/Enemies/slime_fire_walk_b.svg" id="2_wjasn"]
+[ext_resource type="Texture2D" uid="uid://c66ng1k6ylua5" path="res://Art/Platformer assets/Vector/Enemies/slime_fire_walk_a.svg" id="3_g5nts"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_el6qx"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_wjasn")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_g5nts")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}]
+
+[sub_resource type="Animation" id="Animation_ep8vc"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("ColorRect:color")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(1, 1, 1, 0)]
+}
+
+[sub_resource type="Animation" id="Animation_tgw3l"]
+resource_name = "hurting"
+length = 0.39999999999999997
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("ColorRect:color")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.2, 0.4),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [Color(1, 1, 1, 1), Color(0.77909577, 0.106126174, 0.12835406, 0.56700003), Color(1, 1, 1, 1)]
+}
+
+[sub_resource type="Animation" id="Animation_yb7v2"]
+resource_name = "idle"
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("ColorRect:color")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(1, 1, 1, 0)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_62atx"]
+_data = {
+&"RESET": SubResource("Animation_ep8vc"),
+&"hurting": SubResource("Animation_tgw3l"),
+&"idle": SubResource("Animation_yb7v2")
+}
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_lekp7"]
+size = Vector2(77, 42)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_6wwi1"]
+size = Vector2(93, 30)
+
+[node name="strongSlime" type="CharacterBody2D" unique_id=643599985 groups=["enemy"]]
+collision_layer = 2
+collision_mask = 2
+script = ExtResource("1_lgmqa")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1604815738]
+clip_children = 2
+scale = Vector2(1.5, 1.5)
+sprite_frames = SubResource("SpriteFrames_el6qx")
+frame_progress = 0.82153565
+
+[node name="ColorRect" type="ColorRect" parent="AnimatedSprite2D" unique_id=1804584173]
+offset_left = -32.666668
+offset_top = -25.999996
+offset_right = 33.333332
+offset_bottom = 30.00002
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="AnimatedSprite2D" unique_id=1460290097]
+libraries/ = SubResource("AnimationLibrary_62atx")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1039361227]
+position = Vector2(-1, 24)
+shape = SubResource("RectangleShape2D_lekp7")
+
+[node name="Area2D" type="Area2D" parent="." unique_id=38698389]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=336379909]
+position = Vector2(1.5, -13)
+shape = SubResource("RectangleShape2D_6wwi1")
+
+[connection signal="area_entered" from="Area2D" to="." method="_on_area_2d_area_entered"]

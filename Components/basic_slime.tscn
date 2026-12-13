@@ -1,0 +1,55 @@
+[gd_scene format=3 uid="uid://bae1nmcujsq3o"]
+
+[ext_resource type="Script" uid="uid://c25kle631saf6" path="res://Scripts/slime.gd" id="1_vpvf7"]
+[ext_resource type="Texture2D" uid="uid://cslheacatn6dj" path="res://Art/Platformer assets/Sprites/Enemies/Default/slime_normal_walk_b.png" id="2_7qv08"]
+[ext_resource type="Texture2D" uid="uid://bjwib0kutexuf" path="res://Art/Platformer assets/Sprites/Enemies/Default/slime_normal_walk_a.png" id="3_qec7o"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ep8vc"]
+atlas = ExtResource("2_7qv08")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_tgw3l"]
+atlas = ExtResource("3_qec7o")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_jmpqu"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ep8vc")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_tgw3l")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_yb7v2"]
+size = Vector2(77, 40)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_tgw3l"]
+size = Vector2(66, 22)
+
+[node name="basicSlime" type="CharacterBody2D" unique_id=840239033 groups=["enemy"]]
+collision_layer = 2
+collision_mask = 2
+script = ExtResource("1_vpvf7")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1692780641]
+scale = Vector2(1.5, 1.5)
+sprite_frames = SubResource("SpriteFrames_jmpqu")
+frame_progress = 0.45384237
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=710014542]
+position = Vector2(-1, 28)
+shape = SubResource("RectangleShape2D_yb7v2")
+
+[node name="Area2D" type="Area2D" parent="." unique_id=168840479]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=615098710]
+position = Vector2(-2, -3)
+shape = SubResource("RectangleShape2D_tgw3l")
+
+[connection signal="area_entered" from="Area2D" to="." method="_on_area_2d_area_entered"]

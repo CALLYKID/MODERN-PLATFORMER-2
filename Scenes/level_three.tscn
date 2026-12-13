@@ -1,8 +1,8 @@
 [gd_scene format=4 uid="uid://c8od8n5a3n3q7"]
 
-[ext_resource type="PackedScene" uid="uid://c0uw4pncvvolg" path="res://modern-platformer/Components/scrolling_background.tscn" id="1_gwi7b"]
+[ext_resource type="PackedScene" uid="uid://c0uw4pncvvolg" path="res://Components/scrolling_background.tscn" id="1_gwi7b"]
 [ext_resource type="Texture2D" uid="uid://cwpcxv76c44ps" path="res://Art/Platformer assets/Spritesheets/spritesheet-tiles-default.png" id="2_rm1v0"]
-[ext_resource type="PackedScene" uid="uid://bu4kihf4681j4" path="res://modern-platformer/Components/player.tscn" id="3_rm1v0"]
+[ext_resource type="PackedScene" uid="uid://bu4kihf4681j4" path="res://Components/player.tscn" id="3_rm1v0"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_sojq8"]
 texture = ExtResource("2_rm1v0")
@@ -106,7 +106,8 @@ texture_region_size = Vector2i(64, 64)
 
 [sub_resource type="TileSet" id="TileSet_jmpqu"]
 tile_size = Vector2i(64, 64)
-physics_layer_0/collision_layer = 1
+physics_layer_0/collision_layer = 3
+physics_layer_0/collision_mask = 3
 sources/0 = SubResource("TileSetAtlasSource_hi7j2")
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_aqf4a"]
